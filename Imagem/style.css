@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff2e1;
+    color: #000;
+}
+ 
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #fff2e1, #a79277);
+    text-align: center;
+    padding: 20px;
+}
+ 
+.Logo {
+    width: 250px;
+    margin-bottom: 10px;
+    clip-path: circle(50%);
+}
+ 
+/* CONTEÚDO */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+ 
+/* CARDS */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+ 
+/* TITULOS */
+h2 {
+    margin-bottom: 10px;
+}
+ 
+h3 {
+    margin: 10px 0;
+}
+ 
+/* GRID PADRÃO */
+.grid-cardapio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+ 
+/* SCROLL HORIZONTAL (APP STYLE) */
+.app-scroll {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+}
+ 
+/* SOMENTE CARDS DENTRO DO SCROLL */
+.app-scroll > div.card-pizza,
+.app-scroll > div.card-Bolo,
+.app-scroll > div.card-Pastel,
+.app-scroll > div.card-Brotinho {
+    flex: 0 0 auto;
+    min-width: 260px;
+    scroll-snap-align: start;
+}
+ 
+/* CARD PIZZA */
+.card-pizza {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+ 
+.card-pizza:hover {
+    transform: scale(1.05);
+}
+ 
+.card-pizza img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+ 
+.card-pizza h3,
+.card-pizza p,
+.card-pizza span {
+    padding: 5px 10px;
+}
+ 
+.card-pizza span {
+    display: block;
+    font-weight: bold;
+    color: #a79277;
+}
+ 
+/* PASTEL */
+.card-Pastel {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+ 
+.card-Pastel:hover {
+    transform: scale(1.05);
+}
+ 
+.card-Pastel img {
+    width: 90%;
+    height: 250px;
+    object-fit: cover;
+    display: block; /* Remove espaço fantasma abaixo da imagem */
+}
+ 
+.card-Pastel h3,
+.card-Pastel p,
+.card-Pastel span {
+    padding: 5px 10px;
+}
+ 
+.card-Pastel span {
+    display: block;
+    font-weight: bold;
+    color: #a79277;
+}
+ 
+/* BOLO */
+.card-Bolo {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+ 
+.card-Bolo:hover {
+    transform: scale(1.05);
+}
+ 
+.card-Bolo img {
+    width: 90%;
+    height: 200px; /* Reduzido de 350px para não quebrar o scroll horizontal */
+    object-fit: cover;
+    display: block;
+}
+ 
+.card-Bolo h3,
+.card-Bolo p,
+.card-Bolo span {
+    padding: 5% 10px;
+}
+ 
+.card-Bolo span {
+    display: block;
+    font-weight: bold;
+    color: #a79277;
+}
+ 
+/* CONTROLE */
+.controle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+}
+ 
+.controle button {
+    background: #a79277;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: auto; /* Impede que o seletor global "button" aplique width:100% aqui */
+}
+ 
+.qtd {
+    font-weight: bold;
+}
+ 
+/* FORM — aponta para a div#pedidoForm já que o <form> foi substituído */
+#pedidoForm input,
+#pedidoForm select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+ 
+/* BOTÃO GERAL */
+button {
+    background: #a79277;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+ 
+/* BOTÃO ENVIAR PEDIDO */
+#btnEnviar {
+    margin-top: 10px;
+}
+ 
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+ 
+footer img {
+    width: 40px;
+    margin: 5px;
+}
+ 
+/* INSTAGRAM */
+.instagram-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff2e1;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 10px 0;
+    font-weight: bold;
+}
+ 
+.instagram-btn i {
+    font-size: 20px;
+}
+ 
+.instagram-btn:hover {
+    background: #e7c3e7;
+}
+ 
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 48px;
+    height: 48px;
+    z-index: 999;
+}
+ 
+.whatsapp img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+ 
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .grid-cardapio {
+        grid-template-columns: 1fr;
+    }
+ 
+    .Logo {
+        width: 80px;
+    }
+ 
+    /* Cards menores no mobile para caber melhor na tela */
+    .app-scroll > div.card-pizza,
+    .app-scroll > div.card-Bolo,
+    .app-scroll > div.card-Pastel,
+    .app-scroll > div.card-Brotinho {
+        min-width: 200px;
+    }
+}
+.card-Brotinho {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+ 
+.card-Brotinho:hover {
+    transform: scale(1.05);
+}
+ 
+.card-Brotinho img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+ 
+.card-Brotinho h3,
+.card-Brotinho p,
+.card-Brotinho span {
+    padding: 5px 10px;
+}
+ 
+.card-Brotinho span {
+    display: block;
+    font-weight: bold;
+    color: #a79277;
+}
